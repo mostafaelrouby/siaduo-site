@@ -758,3 +758,5 @@ html{scroll-padding-top:84px}
 .hd-src{flex-wrap:nowrap;gap:5px}.hd-src span,.hd-src em{padding:4px 6px;white-space:nowrap}.hd-src i{flex:0 0 10px}
 .hero-dash{inset-inline-end:max(24px,calc((100vw - 1200px)/2))}
 @media (max-width:600px){.lead-ph{flex:none;width:96px;height:96px}}
+
+.chk>span{flex:1 1 0;min-width:0}.sf p a{text-decoration:underline;text-underline-offset:3px}
