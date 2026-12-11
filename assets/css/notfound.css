@@ -178,3 +178,5 @@ section.contact:has(.box){padding-bottom:96px!important}
 .sl .v,.stf .v,.stf-plan .v,h2 .v,h2 .gold{color:inherit!important}
 .f-meet{margin:4px 0 14px;font-size:14.5px;line-height:1.55;color:#4a4566}
 [dir=rtl] .f-meet{font-size:15px}
+
+/* logo-size 40/32 */.nav .logo img{height:40px}@media (max-width:820px){.nav .logo img{height:32px}}

@@ -760,3 +760,5 @@ html{scroll-padding-top:84px}
 @media (max-width:600px){.lead-ph{flex:none;width:96px;height:96px}}
 
 .chk>span{flex:1 1 0;min-width:0}.sf p a{text-decoration:underline;text-underline-offset:3px}
+
+/* logo-size 40/32 */.nav .logo img{height:40px}@media (max-width:820px){.nav .logo img{height:32px}}
