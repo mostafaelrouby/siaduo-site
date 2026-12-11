@@ -1,0 +1,30 @@
+# SiaDuo
+
+> SiaDuo designs and builds data platforms, automation and AI for enterprises and government entities in the United Arab Emirates, on the systems and records they already own. Legal name: Siaduo for Technology Services FZC (Arabic: سيادو للخدمات التقنية ش م ح), Sharjah Publishing City Free Zone, Sharjah, UAE. The site is published in English and Arabic.
+
+SiaDuo works in four areas, delivered by one team: data (integration, a single governed data model, reports and dashboards), automation (approval workflows, scheduled reports, alerts), applied AI (document reading, forecasting, assistants that answer from an organisation's own records, in Arabic and English) and software (Odoo implementation, integrations and custom web and mobile applications). Work usually starts with one process, built on the client's real data, before it is extended. Scenarios on the site are marked "Illustrative" and are not client case studies.
+
+## Company
+- [Home](https://siaduo.com/): what SiaDuo does and for whom
+- [Services](https://siaduo.com/services): data, automation, AI and software in detail
+- [About](https://siaduo.com/about): why the company exists, what the name means, how it works
+
+## Sectors
+- [Construction](https://siaduo.com/construction): site progress, cost and procurement in one daily report
+- [Manufacturing](https://siaduo.com/manufacturing): machine, quality, stock and ERP data for planners and plant managers
+- [Tourism and hospitality](https://siaduo.com/tourism): bookings, rates, channels and reviews for pricing and staffing
+- [Education](https://siaduo.com/education): enrolment, attendance, assessment and finance data for school leaders and authorities
+- [Healthcare](https://siaduo.com/healthcare): appointments, supply, beds and finance for clinic and hospital operators
+- [Pharma](https://siaduo.com/pharma): batch traceability across production, quality, inventory and distribution
+- [Retail and e-commerce](https://siaduo.com/retail): demand by product and location from point-of-sale, online and stock data
+- [Professional services](https://siaduo.com/professional): utilisation, margin and cash by client and engagement
+- [Logistics and supply chain](https://siaduo.com/logistics): every shipment on one screen from order, warehouse, fleet and carrier data
+
+## Arabic
+- [الصفحة الرئيسية](https://siaduo.com/ar/)
+- [الخدمات](https://siaduo.com/ar/services)
+- [من نحن](https://siaduo.com/ar/about)
+
+## Optional
+- [Privacy policy](https://siaduo.com/privacy)
+- [Terms of use](https://siaduo.com/terms)

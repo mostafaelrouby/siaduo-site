@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://DOMAIN/about.html</loc></url>
-  <url><loc>https://DOMAIN/ar/about.html</loc></url>
-  <url><loc>https://DOMAIN/ar/construction.html</loc></url>
-  <url><loc>https://DOMAIN/ar/education.html</loc></url>
-  <url><loc>https://DOMAIN/ar/healthcare.html</loc></url>
-  <url><loc>https://DOMAIN/ar/</loc></url>
-  <url><loc>https://DOMAIN/ar/logistics.html</loc></url>
-  <url><loc>https://DOMAIN/ar/manufacturing.html</loc></url>
-  <url><loc>https://DOMAIN/ar/pharma.html</loc></url>
-  <url><loc>https://DOMAIN/ar/privacy.html</loc></url>
-  <url><loc>https://DOMAIN/ar/professional.html</loc></url>
-  <url><loc>https://DOMAIN/ar/retail.html</loc></url>
-  <url><loc>https://DOMAIN/ar/services.html</loc></url>
-  <url><loc>https://DOMAIN/ar/terms.html</loc></url>
-  <url><loc>https://DOMAIN/ar/tourism.html</loc></url>
-  <url><loc>https://DOMAIN/construction.html</loc></url>
-  <url><loc>https://DOMAIN/education.html</loc></url>
-  <url><loc>https://DOMAIN/healthcare.html</loc></url>
-  <url><loc>https://DOMAIN/</loc></url>
-  <url><loc>https://DOMAIN/logistics.html</loc></url>
-  <url><loc>https://DOMAIN/manufacturing.html</loc></url>
-  <url><loc>https://DOMAIN/pharma.html</loc></url>
-  <url><loc>https://DOMAIN/privacy.html</loc></url>
-  <url><loc>https://DOMAIN/professional.html</loc></url>
-  <url><loc>https://DOMAIN/retail.html</loc></url>
-  <url><loc>https://DOMAIN/services.html</loc></url>
-  <url><loc>https://DOMAIN/terms.html</loc></url>
-  <url><loc>https://DOMAIN/tourism.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://siaduo.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/"/></url>
+  <url><loc>https://siaduo.com/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/about"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/about"/></url>
+  <url><loc>https://siaduo.com/construction</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/construction"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/construction"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/construction"/></url>
+  <url><loc>https://siaduo.com/education</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/education"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/education"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/education"/></url>
+  <url><loc>https://siaduo.com/healthcare</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/healthcare"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/healthcare"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/healthcare"/></url>
+  <url><loc>https://siaduo.com/logistics</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/logistics"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/logistics"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/logistics"/></url>
+  <url><loc>https://siaduo.com/manufacturing</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/manufacturing"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/manufacturing"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/manufacturing"/></url>
+  <url><loc>https://siaduo.com/pharma</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/pharma"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/pharma"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/pharma"/></url>
+  <url><loc>https://siaduo.com/privacy</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/privacy"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/privacy"/></url>
+  <url><loc>https://siaduo.com/professional</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/professional"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/professional"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/professional"/></url>
+  <url><loc>https://siaduo.com/retail</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/retail"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/retail"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/retail"/></url>
+  <url><loc>https://siaduo.com/services</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/services"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/services"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/services"/></url>
+  <url><loc>https://siaduo.com/terms</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/terms"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/terms"/></url>
+  <url><loc>https://siaduo.com/tourism</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/tourism"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/tourism"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/tourism"/></url>
+  <url><loc>https://siaduo.com/ar/</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/"/></url>
+  <url><loc>https://siaduo.com/ar/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/about"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/about"/></url>
+  <url><loc>https://siaduo.com/ar/construction</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/construction"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/construction"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/construction"/></url>
+  <url><loc>https://siaduo.com/ar/education</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/education"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/education"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/education"/></url>
+  <url><loc>https://siaduo.com/ar/healthcare</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/healthcare"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/healthcare"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/healthcare"/></url>
+  <url><loc>https://siaduo.com/ar/logistics</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/logistics"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/logistics"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/logistics"/></url>
+  <url><loc>https://siaduo.com/ar/manufacturing</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/manufacturing"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/manufacturing"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/manufacturing"/></url>
+  <url><loc>https://siaduo.com/ar/pharma</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/pharma"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/pharma"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/pharma"/></url>
+  <url><loc>https://siaduo.com/ar/privacy</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/privacy"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/privacy"/></url>
+  <url><loc>https://siaduo.com/ar/professional</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/professional"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/professional"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/professional"/></url>
+  <url><loc>https://siaduo.com/ar/retail</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/retail"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/retail"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/retail"/></url>
+  <url><loc>https://siaduo.com/ar/services</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/services"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/services"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/services"/></url>
+  <url><loc>https://siaduo.com/ar/terms</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/terms"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/terms"/></url>
+  <url><loc>https://siaduo.com/ar/tourism</loc><xhtml:link rel="alternate" hreflang="en" href="https://siaduo.com/tourism"/><xhtml:link rel="alternate" hreflang="ar" href="https://siaduo.com/ar/tourism"/><xhtml:link rel="alternate" hreflang="x-default" href="https://siaduo.com/tourism"/></url>
 </urlset>

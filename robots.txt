@@ -1,4 +1,20 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://DOMAIN/sitemap.xml
+# Search and AI answer engines are welcome to read and cite this site.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://siaduo.com/sitemap.xml

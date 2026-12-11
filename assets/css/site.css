@@ -726,3 +726,4 @@ html{scroll-padding-top:84px}
 .cmp-after[data-k="4"] .ok{transform:scale(1.25)}
 @media (prefers-reduced-motion:reduce){.cmp-svg *,.cmp-list *{animation:none!important;transition:none!important}}
 @media (max-width:860px){.cmp{grid-template-columns:1fr;grid-template-rows:none;row-gap:0}.cmp-col{grid-row:auto;grid-template-rows:none;padding:24px}.cmp-list{grid-row:auto;grid-template-rows:none}.cmp-arrow{grid-column:1;grid-row:auto;margin:-10px auto;transform:rotate(90deg)}[dir=rtl] .cmp-arrow svg{transform:none}}
+.js .statement .hl .sw:not(.lit){opacity:.7}
