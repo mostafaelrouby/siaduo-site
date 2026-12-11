@@ -8,8 +8,11 @@ SiaDuo works in four areas, delivered by one team: data (integration, a single g
 - [Home](https://siaduo.com/): what SiaDuo does and for whom
 - [Services](https://siaduo.com/services): data, automation, AI and software in detail
 - [About](https://siaduo.com/about): why the company exists, what the name means, how it works
+- [How we handle data](https://siaduo.com/data): hosting, access, personal data, AI use and hand-over
+- [Insights](https://siaduo.com/insights): short practical notes on data, automation and AI in UAE organisations
 
 ## Sectors
+- [Government](https://siaduo.com/government): strategic indicators, service requests and Arabic correspondence for government entities
 - [Construction](https://siaduo.com/construction): site progress, cost and procurement in one daily report
 - [Manufacturing](https://siaduo.com/manufacturing): machine, quality, stock and ERP data for planners and plant managers
 - [Tourism and hospitality](https://siaduo.com/tourism): bookings, rates, channels and reviews for pricing and staffing
