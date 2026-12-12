@@ -374,3 +374,4 @@ html{scroll-padding-top:84px}
 /* footer-ts */.sf-brand img{height:59px;width:auto}
 
 /* header-ts */.nav .logo picture{display:block;line-height:0}@media (min-width:821px){.nav .logo img{height:52px}}
+/* header-ts-noshrink */@media (min-width:821px){.nav .logo{flex-shrink:0}}
